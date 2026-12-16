@@ -153,6 +153,26 @@ CREATE TABLE dbo.RequestItems (
 );
 GO
 
+-- История проверок (для отката дат при удалении заявки/позиции)
+CREATE TABLE dbo.CheckHistory (
+    HistoryId         int IDENTITY(1,1) NOT NULL,
+    InstanceId        int               NOT NULL,
+    RequestId         int               NULL,
+    PrevLastCheckDate date              NULL,
+    PrevNextCheckDate date              NULL,
+    NewLastCheckDate  date              NULL,
+    NewNextCheckDate  date              NULL,
+    ChangedAt         datetime2(0)      NOT NULL CONSTRAINT DF_CheckHistory_ChangedAt DEFAULT (SYSDATETIME()),
+    CONSTRAINT PK_CheckHistory PRIMARY KEY CLUSTERED (HistoryId),
+    CONSTRAINT FK_CheckHistory_Instances FOREIGN KEY (InstanceId)
+        REFERENCES dbo.Instances (InstanceId)
+        ON DELETE NO ACTION ON UPDATE NO ACTION,
+    CONSTRAINT FK_CheckHistory_Requests FOREIGN KEY (RequestId)
+        REFERENCES dbo.Requests (RequestId)
+        ON DELETE SET NULL ON UPDATE NO ACTION
+);
+GO
+
 
 SET IDENTITY_INSERT dbo.Roles ON;
 INSERT dbo.Roles (RoleId, RoleName) VALUES
