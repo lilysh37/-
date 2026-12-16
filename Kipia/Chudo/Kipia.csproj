@@ -6,8 +6,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{350169B3-8554-4E48-B708-4ACBF7634BD8}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>Chudo</RootNamespace>
-    <AssemblyName>Chudo</AssemblyName>
+    <RootNamespace>Kipia</RootNamespace>
+    <AssemblyName>Kipia</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>

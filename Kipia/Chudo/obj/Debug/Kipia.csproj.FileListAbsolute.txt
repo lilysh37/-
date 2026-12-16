@@ -1,3 +1,8 @@
+C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Kipia.mdf
+C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Kipia_log.ldf
+C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Kipia.exe.config
+C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Kipia.exe
+C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Kipia.pdb
 C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.csproj.AssemblyReference.cache
 C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.RequestForm.resources
 C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.LoginForm.resources
@@ -5,13 +10,8 @@ C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia
 C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.RequestDetailsForm.resources
 C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.RequestsForm.resources
 C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.DeviceForm.resources
+C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.Properties.Resources.resources
 C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.csproj.GenerateResource.cache
-C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Chudo.exe
-C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Chudo.pdb
-C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Kipia.mdf
-C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Kipia_log.ldf
-C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Chudo.exe.config
-C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Chudo.exe
-C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\bin\Debug\Chudo.pdb
-C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Chudo.Properties.Resources.resources
 C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.csproj.CoreCompileInputs.cache
+C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.exe
+C:\Users\37lyl\Desktop\Praktika\ПП01(3 производственная)\Kipia\Chudo\obj\Debug\Kipia.pdb

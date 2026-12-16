@@ -10,7 +10,7 @@
 
 #pragma warning disable 1591
 
-namespace Chudo {
+namespace Kipia {
     
     
     /// <summary>
@@ -5392,7 +5392,7 @@ namespace Chudo {
         }
     }
 }
-namespace Chudo.KipiaDataSetTableAdapters {
+namespace Kipia.KipiaDataSetTableAdapters {
     
     
     /// <summary>
